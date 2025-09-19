@@ -1,0 +1,181 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.grid_1-1-1-1-1-1 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  max-width: 350px; /* Add this line */
+  margin: 0 auto; /* Center the grid */
+}
+.grid_1-1-1-1-1-1 a img {
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+  cursor: pointer;
+  border: 2px solid #ccc;
+  border-radius: px;
+}
+
+.grid_1-1-1-1-1-1 a:hover img,
+.grid_1-1-1-1-1-1 a:focus img {
+  transform: scale(1.2);
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 5);
+  opacity: 0.85;
+}
+
+.imagegladskraldespand img {
+  clip-path: circle(37% at 50% 50%);
+  object-fit: cover;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header h1 {
+  display: flex;
+  text-align: center;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  background-color: rgb(77, 74, 74);
+  border: 5px solid #888;
+  border-radius: 12px;
+  padding: 16px 8px;
+  max-width: 350px;
+  justify-content: center;
+  margin-bottom: 50px;
+  margin-top: 30px;
+}
+
+body {
+  background-color: #2e2e2e;
+  background: linear-gradient(100deg, #000000, #ffffff, #000000);
+}
+.menu-grid {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.menu-grid .grid_1-1-1-1-1-1 {
+  background: rgba(100, 99, 99, 0.9);
+  border: 2px solid #888;
+  border-radius: 12px;
+  padding: 16px 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  max-width: 350px;
+  width: 100%;
+}
+
+.imagemiddle,
+.imagesmall,
+.imagebar,
+.imagebardans,
+.imagebirkegade,
+.imagebrandtpols,
+.imagecisternene,
+.imagegladskraldespand,
+.imagegrenstor,
+.imagekatstor,
+.imagelufthavnstor,
+.imagemurstor,
+.imageportstor,
+.imagereffenstor,
+.imagescenestor,
+.imagestorstolstor,
+.imagetanktopsstor,
+.imageteltstor,
+.imageunderligstor,
+.imagevinduestor {
+  width: auto;
+  margin: 0 auto;
+  display: block;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.imagemiddle img,
+.imagesmall img,
+.imagebar img,
+.imagebardans img,
+.imagebirkegade img,
+.imagebrandtpols img,
+.imagecisternene img,
+.imagegladskraldespand img,
+.imagegrenstor img,
+.imagekatstor img,
+.imagelufthavnstor img,
+.imagemurstor img,
+.imageportstor img,
+.imagereffenstor img,
+.imagescenestor img,
+.imagestorstolstor img,
+.imagetanktopsstor img,
+.imageteltstor img,
+.imageunderligstor img,
+.imagevinduestor img {
+  width: 40%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 4px solid #000000;
+  border-radius: 12px;
+}
+
+/* Responsive: Make images 90% width on mobile */
+@media (max-width: 700px) {
+  .imagemiddle img,
+  .imagesmall img,
+  .imagebar img,
+  .imagebardans img,
+  .imagebirkegade img,
+  .imagebrandtpols img,
+  .imagecisternene img,
+  .imagegladskraldespand img,
+  .imagegrenstor img,
+  .imagekatstor img,
+  .imagelufthavnstor img,
+  .imagemurstor img,
+  .imageportstor img,
+  .imagereffenstor img,
+  .imagescenestor img,
+  .imagestorstolstor img,
+  .imagetanktopsstor img,
+  .imageteltstor img,
+  .imageunderligstor img,
+  .imagevinduestor img {
+    width: 90%;
+  }
+  .imagemiddle,
+  .imagesmall,
+  .imagebar,
+  .imagebardans,
+  .imagebirkegade,
+  .imagebrandtpols,
+  .imagecisternene,
+  .imagegladskraldespand,
+  .imagegrenstor,
+  .imagekatstor,
+  .imagelufthavnstor,
+  .imagemurstor,
+  .imageportstor,
+  .imagereffenstor,
+  .imagescenestor,
+  .imagestorstolstor,
+  .imagetanktopsstor,
+  .imageteltstor,
+  .imageunderligstor,
+  .imagevinduestor {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
